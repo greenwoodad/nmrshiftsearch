@@ -68,7 +68,7 @@ $$\text{HK ratio} = \frac{\text{one-to-one matched peaks}}{\text{total peaks for
 
 - **1.00** — all database peaks for this compound matched; strong evidence of identity (especially for compounds with many signals)
 - **≥ 0.80** — likely strong structural similarity
-- **< 0.50** — partial match; may indicate a related compound or substructure
+- **< 0.50** — possible partial match; may indicate a related compound or substructure, or not!
 
 Note that compounds with very few database peaks can achieve high ratios with limited evidence. The unique hits column (peaks matched by this compound and no other) provides additional confidence, especially for unusual nuclei like ¹¹B and ²⁹Si.
 
